@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆mv媒体在线免费观看_影视MV在线播放_短视频音乐推荐</title>
+<meta name="description" content="豆mv媒体在线免费观看，提供影视MV在线播放、短视频音乐推荐与精选片单，陪伴每一次观影听歌时光。">
+<meta name="keywords" content="豆mv媒体在线免费观看,影视MV在线播放,短视频音乐推荐,豆mv片单">
+<meta name="theme-color" content="#4c3fd6">
+<link rel="canonical" href="https://doumv.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "豆mv媒体在线免费观看",
+  "alternateName": "豆mv",
+  "url": "https://doumv.example.com/",
+  "description": "豆mv媒体在线免费观看，涵盖影视MV在线播放、短视频音乐推荐与主题片单。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://doumv.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#4c3fd6;
+  --brand-2:#7a5cff;
+  --brand-3:#ff6b8a;
+  --ink:#1c1a2e;
+  --ink-2:#4a4760;
+  --ink-3:#7e7b92;
+  --line:#e5e2f2;
+  --bg:#f7f6fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(76,63,214,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:#d9d4ff;color:var(--ink)}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* 顶部 */
+.topbar{background:rgba(247,246,252,.92);backdrop-filter:blur(10px);position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand);flex:0 0 auto}
+.logo .dot{width:28px;height:28px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-3));display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:900}
+.nav-links{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0}
+.nav-links a{display:block;padding:8px 12px;border-radius:10px;font-size:.94rem;color:var(--ink-2);transition:.2s}
+.nav-links a:hover{background:#ece9fb;color:var(--brand)}
+.menu-btn{display:none;margin-left:auto;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.menu-btn span{display:block;width:18px;height:2px;background:var(--ink-2);border-radius:2px;transition:.2s}
+.menu-btn.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-btn.open span:nth-child(2){opacity:0}
+.menu-btn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* 英雄区 */
+.hero{position:relative;overflow:hidden;padding:64px 0 56px;background:
+  radial-gradient(circle at 12% 18%,rgba(122,92,255,.18),transparent 55%),
+  radial-gradient(circle at 88% 0%,rgba(255,107,138,.16),transparent 50%),
+  linear-gradient(180deg,#fbfaff,var(--bg));
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.7rem);line-height:1.28;margin:0 0 16px;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--brand-3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 26px}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;color:var(--brand);background:#eeebff;border:1px solid #ddd7ff;padding:5px 13px;border-radius:999px;margin-bottom:18px;font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(76,63,214,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(76,63,214,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:28px;margin-top:32px;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:var(--ink-3)}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--ink);line-height:1.3}
+.hero-art{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 22px 50px rgba(40,30,110,.22);border:1px solid #e9e5ff}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-art .play{position:absolute;left:16px;bottom:16px;background:rgba(28,26,46,.72);backdrop-filter:blur(6px);color:#fff;font-size:.82rem;padding:8px 14px;border-radius:999px;display:flex;align-items:center;gap:8px}
+
+/* 搜索 */
+.search-band{padding:34px 0 10px}
+.search-box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow);display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.search-box input{flex:1 1 240px;min-width:0;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:#faf9ff;font-size:.96rem;color:var(--ink)}
+.search-box input:focus{border-color:var(--brand-2);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(122,92,255,.16)}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;padding:14px 4px 0}
+.tag{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:6px 14px;border-radius:999px;font-size:.85rem;transition:.2s}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.86rem;color:var(--ink-3);padding:12px 4px 0;min-height:1.4em}
+
+/* 区块 */
+section{padding:56px 0}
+.sec-head{max-width:720px;margin-bottom:28px}
+.sec-head .k{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.3rem,3vw,1.85rem);margin:8px 0 10px;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.97rem}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(76,63,214,.14);border-color:#d5cffb}
+.card .thumb{position:relative;aspect-ratio:16/10;background:#eceafa;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .badge{position:absolute;top:12px;left:12px;background:rgba(28,26,46,.75);color:#fff;font-size:.74rem;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px)}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1.02rem;margin:0;line-height:1.45}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card .meta{display:flex;align-items:center;gap:10px;font-size:.8rem;color:var(--ink-3);margin-top:auto;padding-top:6px;flex-wrap:wrap}
+.act{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fbfaff;color:var(--ink-2);padding:5px 11px;border-radius:999px;font-size:.8rem;transition:.2s}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.on{background:#eeebff;border-color:#c9c0ff;color:var(--brand);font-weight:700}
+.act .ic{font-size:.86rem;line-height:1}
+
+/* 特色长文 */
+.feature{background:linear-gradient(180deg,#fff,#f5f3fe);border-radius:22px;border:1px solid var(--line);padding:34px;display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
+.feature h2{font-size:clamp(1.25rem,2.9vw,1.7rem);margin:0 0 14px}
+.feature p{color:var(--ink-2);margin:0 0 14px;font-size:.96rem}
+.feature ul{margin:0;padding-left:18px;color:var(--ink-2);font-size:.94rem}
+.feature ul li{margin-bottom:6px}
+.feature img{border-radius:16px;box-shadow:0 14px 32px rgba(40,30,110,.16)}
+
+/* 数据/时间线 */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--brand-2),#e5e2f2)}
+.timeline li{position:relative;padding:0 0 22px 34px}
+.timeline li::before{content:"";position:absolute;left:3px;top:8px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--brand-2)}
+.timeline h3{margin:0 0 4px;font-size:1rem}
+.timeline span{font-size:.8rem;color:var(--brand-2);font-weight:700}
+.timeline p{margin:2px 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:900px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px;transition:border-color .2s}
+details[open]{border-color:#cdc4ff;box-shadow:var(--shadow)}
+summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:700;font-size:.98rem;display:flex;align-items:center;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--brand-2);font-weight:700;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 16px;color:var(--ink-2);font-size:.93rem}
+
+/* 订阅/CTA */
+.cta{margin:10px 0 0;background:linear-gradient(135deg,var(--brand),#6a4bec 55%,var(--brand-3));border-radius:24px;padding:42px 34px;color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;right:-60px;top:-70px;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.12)}
+.cta h2{margin:0 0 10px;font-size:clamp(1.25rem,2.8vw,1.7rem);color:#fff}
+.cta p{margin:0;color:rgba(255,255,255,.88);font-size:.95rem}
+.cta form{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+.cta input{flex:1 1 200px;min-width:0;padding:13px 16px;border-radius:12px;border:none;font-size:.95rem}
+.cta button{background:#fff;color:var(--brand);border:none;padding:13px 24px;border-radius:12px;font-weight:800;transition:.2s}
+.cta button:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.msg{font-size:.85rem;margin-top:10px;min-height:1.2em;color:#fff;position:relative;z-index:1}
+
+/* 页脚 */
+footer{background:#1a1730;color:#b9b5cd;padding:48px 0 26px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 12px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.88rem}
+footer a:hover{color:#fff}
+footer p{font-size:.88rem;margin:0 0 10px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem}
+
+/* Toast / 回到顶部 */
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#1c1a2e;color:#fff;padding:11px 20px;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(76,63,214,.35);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr;padding:26px}
+  .cta{grid-template-columns:1fr;padding:32px 24px}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav{height:58px}
+  .menu-btn{display:flex}
+  .nav-links{position:absolute;left:0;right:0;top:58px;flex-direction:column;gap:2px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(30,22,80,.10);padding:10px 16px 16px;display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 12px}
+  .g3,.g2{grid-template-columns:1fr}
+  .hero{padding:44px 0 36px}
+  .hero-stats{gap:18px}
+  .hero-stats strong{font-size:1.2rem}
+  section{padding:44px 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .g4{grid-template-columns:1fr}
+  .wrap{padding:0 14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot">豆</span>豆mv媒体在线免费观看</a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#feature">平台特色</a></li>
+      <li><a href="#playlist">精选片单</a></li>
+      <li><a href="#howto">观看指南</a></li>
+      <li><a href="#news">内容动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">◆ 每日更新 · 免费点播 · 高清流畅</span>
+        <h1>豆mv媒体在线免费观看，让好音乐与好影像<em>触手可及</em></h1>
+        <p class="lead">豆mv媒体在线免费观看聚合影视原声MV、短视频热歌与独立音乐人作品，无需注册即可浏览主题片单，按风格、年代与情绪快速筛选。我们相信，一首合适的歌能让画面有记忆点，一段精心剪辑的影像也能让旋律重新被听见。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#playlist">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#howto">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1800+</strong>在库MV与影像单元</div>
+          <div><strong>9大</strong>情绪与风格分区</div>
+          <div><strong>每日</strong>小批量新增推荐</div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1000&q=70" alt="豆mv媒体在线免费观看界面中正在播放的音乐影像画面">
+        <span class="play">▶ 正在播放：豆mv精选片单 · 周末夜听</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 搜索与筛选 -->
+  <div class="search-band">
+    <div class="wrap">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索片单、歌手、风格，例如：电影原声、民谣、赛博" aria-label="搜索豆mv片单内容">
+        <button class="btn btn-primary" id="searchBtn" type="button">查找片单</button>
+      </div>
+      <div class="tag-row" id="tagRow" role="tablist" aria-label="片单标签筛选">
+        <button class="tag active" data-tag="全部" role="tab" aria-selected="true">全部</button>
+        <button class="tag" data-tag="电影原声" role="tab" aria-selected="false">电影原声</button>
+        <button class="tag" data-tag="民谣" role="tab" aria-selected="false">民谣</button>
+        <button class="tag" data-tag="电子" role="tab" aria-selected="false">电子</button>
+        <button class="tag" data-tag="现场" role="tab" aria-selected="false">现场</button>
+        <button class="tag" data-tag="短视频" role="tab" aria-selected="false">短视频</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">共 6 个精选片单，点击卡片下方按钮可收藏或点赞。</p>
+    </div>
+  </div>
+
+  <!-- 平台特色 -->
+  <section id="feature">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="k">Platform</span>
+        <h2>为什么豆mv媒体在线免费观看值得收藏</h2>
+        <p>从内容组织到播放体验，豆mv把「找得到、看得顺、听得清」当成基本要求。以下四个方面的设计，直接决定了你在豆mv媒体在线免费观看时的实际感受。</p>
+      </div>
+      <div class="feature">
+        <div>
+          <h2>为影像与旋律重新配对的内容逻辑</h2>
+          <p>传统的MV站往往按歌手或发行时间堆叠，豆mv的做法更接近策展：每一部影像单元都被标注了情绪、节奏、适合场景与画面风格，用户在豆mv媒体在线免费观看时可以直接按「想找的氛围」进入，而不是先知道歌名。</p>
+          <p>这样的组织方式对影视剪辑爱好者尤其友好：同一段城市夜景，可以配电子、可以配民谣，豆mv会把同主题下不同处理的MV并列展示，让选择变得直观。</p>
+          <ul>
+            <li>情绪标签：舒缓、明亮、怀旧、赛博、治愈</li>
+            <li>场景标签：通勤、深夜独处、运动、聚会、创作</li>
+            <li>画面标签：实拍城市、动画、胶片质感、舞台现场</li>
+            <li>片单说明：每个片单附一段策展笔记，解释编排思路</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" alt="豆mv媒体在线免费观看中用于氛围筛选的音乐影像缩略图拼贴">
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选片单 -->
+  <section id="playlist" style="padding-top:10px">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="k">Playlist</span>
+        <h2>豆mv精选片单：本周主题推荐</h2>
+        <p>下列片单定期轮换，覆盖电影原声、民谣、电子、现场与短视频热歌五条线索。豆mv媒体在线免费观看支持按标签筛选，也可以直接搜索关键词定位。</p>
+      </div>
+      <div class="grid g3" id="cardGrid">
+
+        <article class="card" data-tag="电影原声" data-title="胶片城市 电影原声 夜行车">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="胶片城市片单封面：夜晚车流中的电影原声影像">
+            <span class="badge">电影原声</span>
+          </div>
+          <div class="body">
+            <h3>胶片城市 · 夜行车原声</h3>
+            <p>把七部都市题材影片的结尾曲重新剪辑成一条线，适合夜晚赶路时戴耳机完整听完。</p>
+            <div class="meta">
+              <button class="act like" type="button" aria-pressed="false"><span class="ic">♥</span><span class="n">128</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ic">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="民谣" data-title="小城木吉他 民谣 治愈 独处">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=800&q=70" alt="小城木吉他片单封面：一把木吉他在窗边"
+            >
+            <span class="badge">民谣</span>
+          </div>
+          <div class="body">
+            <h3>小城木吉他 · 慢拍子民谣</h3>
+            <p>六首以木吉他为主的原创作品，画面多用窗边、院子与旧街，平静而不寡淡。</p>
+            <div class="meta">
+              <button class="act like" type="button" aria-pressed="false"><span class="ic">♥</span><span class="n">96</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ic">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电子" data-title="赛博霓虹 电子 夜色 未来感">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70" alt="赛博霓虹片单封面：演播室中电子音乐设备的冷色灯光">
+            <span class="badge">电子</span>
+          </div>
+          <div class="body">
+            <h3>赛博霓虹 · 电子夜景拼贴</h3>
+            <p>合成器音色与霓虹夜景叠加，八个短片单元连续播放，适合创作时的背景影像。</p>
+            <div class="meta">
+              <button class="act like" type="button" aria-pressed="false"><span class="ic">♥</span><span class="n">154</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ic">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="现场" data-title="Livehouse 现场 乐队 舞台">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=70" alt="Livehouse现场片单封面：舞台灯光下的乐队演奏瞬间">
+            <span class="badge">现场</span>
+          </div>
+          <div class="body">
+            <h3>Livehouse 现场 · 舞台原声纪录</h3>
+            <p>收录五支独立乐队的现场片段，保留观众声与舞台失误，呈现未经修饰的现场感。</p>
+            <div class="meta">
+              <button class="act like" type="button" aria-pressed="false"><span class="ic">♥</span><span class="n">211</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ic">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="短视频" data-title="十五秒爆点 短视频 热歌 剪辑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="十五秒爆点片单封面：手机拍摄用于短视频创作的竖屏场景">
+            <span class="badge">短视频</span>
+          </div>
+          <div class="body">
+            <h3>十五秒爆点 · 短视频热歌拆解</h3>
+            <p>分析当下短片中高频使用的十个副歌片段，标注节拍点与可复用的转场位置。</p>
+            <div class="meta">
+              <button class="act like" type="button" aria-pressed="false"><span class="ic">♥</span><span class="n">173</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ic">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="电影原声 现场" data-title="跨年倒数 现场 电影原声 合唱">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=800&q=70" alt="跨年倒数片单封面：人群举起手机灯光的现场画面">
+            <span class="badge">现场</span>
+          </div>
+          <div class="body">
+            <h3>跨年倒数 · 大合唱混剪</h3>
+            <p>把不同城市跨年现场的同名曲目剪在一起，人声逐渐叠加，形成一段集体记忆式的影像。</p>
+            <div class="meta">
+              <button class="act like" type="button" aria-pressed="false"><span class="ic">♥</span><span class="n">189</span></button>
+              <button class="act fav" type="button" aria-pressed="false"><span class="ic">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="result-hint" id="emptyHint" style="display:none">没有找到匹配的片单，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="howto">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="k">Guide</span>
+        <h2>豆mv媒体在线免费观看的完整流程</h2>
+        <p>初次接触的用户，按下面四个步骤操作，可以在两分钟内完成从打开页面到连续播放的全部过程。豆mv媒体在线免费观看不设强制注册，浏览与筛选始终开放。</p>
+      </div>
+      <div class="grid g4">
+        <div class="card" style="padding:20px">
+          <div style="font-size:1.5rem;color:var(--brand-2);font-weight:900">01</div>
+          <h3 style="margin:6px 0 8px">选择入口</h3>
+          <p>打开首页后先看到的是精选片单墙，也可以直接用顶部搜索框输入歌名、导演或情绪词，系统会即时在本地过滤结果。</p>
+        </div>
+        <div class="card" style="padding:20px">
+          <div style="font-size:1.5rem;color:var(--brand-2);font-weight:900">02</div>
+          <h3 style="margin:6px 0 8px">按标签缩小范围</h3>
+          <p>风格标签与关键词可叠加使用。例如先选「民谣」再搜「独处」，豆mv只会保留同时满足两个条件的片单，减少试错。</p>
+        </div>
+        <div class="card" style="padding:20px">
+          <div style="font-size:1.5rem;color:var(--brand-2);font-weight:900">03</div>
+          <h3 style="margin:6px 0 8px">连续播放</h3>
+          <p>每个片单内的单元按策展顺序排列，默认自动衔接。想切换顺序时，可在播放列表里手动调整，播放进度会本地记住。</p>
+        </div>
+        <div class="card" style="padding:20px">
+          <div style="font-size:1.5rem;color:var(--brand-2);font-weight:900">04</div>
+          <h3 style="margin:6px 0 8px">收藏与回顾</h3>
+          <p>点击卡片上的收藏按钮，片单会被加入本机收藏列表。收藏状态保存在浏览器本地，下次打开仍然保留。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容动态 -->
+  <section id="news" style="background:linear-gradient(180deg,#fbfaff,#f2f0fb)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="k">Updates</span>
+        <h2>豆mv内容动态与编辑手记</h2>
+        <p>这里记录片单的更新节奏、影像单元的补充方向，以及编辑团队在挑选作品时的判断依据。内容会随季节与年度主题调整。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <ul class="timeline">
+            <li>
+              <span>2026年12月</span>
+              <h3>冬季主题片单上线</h3>
+              <p>新增「雪后清晨」「暖气房里的旧唱片」两个片单，共收录二十四个影像单元，画面偏冷调，配乐以钢琴与弦乐为主。</p>
+            </li>
+            <li>
+              <span>2026年11月</span>
+              <h3>短视频热歌拆解栏目扩容</h3>
+              <p>把原有的十个副歌片段扩展到二十个，并且为每个片段补充了节拍点标注，方便剪辑者直接对齐画面。</p>
+            </li>
+            <li>
+              <span>2026年10月</span>
+              <h3>现场影像的授权合作</h3>
+              <p>与三家Livehouse达成内容合作，其演出片段将以每月两期的频率进入豆mv的现场频道，保留原始观众声。</p>
+            </li>
+            <li>
+              <span>2026年9月</span>
+              <h3>搜索与筛选体验优化</h3>
+              <p>搜索现在支持模糊匹配，输入半截歌名也能命中。标签筛选改为可叠加模式，筛选结果会即时更新提示文字。</p>
+            </li>
+          </ul>
+        </div>
+        <div style="display:grid;gap:18px">
+          <div class="card" style="flex-direction:row;padding:0">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=600&q=70" alt="编辑团队在讨论豆mv媒体在线免费观看片单编排的工作场景" style="width:42%;object-fit:cover">
+            <div class="body">
+              <h3>编辑如何挑选一支MV</h3>
+              <p>判断标准有三层：旋律是否耐听、画面是否有独立的叙事、以及它在片单里能否承担转场与推进的作用。三者缺一，通常不会入选。</p>
+            </div>
+          </div>
+          <div class="card" style="flex-direction:row;padding:0">
+            <img src="https://images.unsplash.com/photo-1499415479124-43c32433a620?auto=format&fit=crop&w=600&q=70" alt="豆mv媒体在线免费观看使用耳机进行音频质量检查的画面" style="width:42%;object-fit:cover">
+            <div class="body">
+              <h3>音频质量的基本线</h3>
+              <p>所有上架单元都需要通过一次人工听检，重点确认人声是否清晰、有无爆音以及副歌部分是否被过度压缩。音质是观看体验的底线。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="k">FAQ</span>
+        <h2>关于豆mv媒体在线免费观看的常见问题</h2>
+        <p>以下问题来自实际的用户反馈，覆盖授权、播放、收藏与投稿四个方面。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>豆mv媒体在线免费观看需要注册账号吗？</summary>
+          <p>浏览、筛选与播放均不需要注册。收藏与播放进度默认保存在浏览器本地，清除浏览器数据后需要重新标记。后续如果开放高级片单订阅，会以可选项的方式出现，不影响免费内容的访问。</p>
+        </details>
+        <details>
+          <summary>片单多久更新一次？</summary>
+          <p>常规更新以每周一次的小批量补充为主，季度主题片单会提前预告。遇到大型演出或影视作品上线，可能临时追加专题，具体会体现在内容动态板块的时间线上。</p>
+        </details>
+        <details>
+          <summary>收藏的片单会同步到其他设备吗？</summary>
+          <p>目前收藏状态仅保存在当前浏览器，不进行跨设备同步。这是出于减少个人数据收集的考虑，也避免了不必要的登录环节。</p>
+        </details>
+        <details>
+          <summary>如何向豆mv推荐作品或提交投稿？</summary>
+          <p>在页面底部的投稿邮箱中发送作品链接与简介即可。编辑团队会在收到后的五个工作日内给出是否收录的回复，未收录的作品也会说明主要原因。</p>
+        </details>
+        <details>
+          <summary>为什么某些影像在移动网络下加载较慢？</summary>
+          <p>影像单元普遍采用自适应码率，移动网络下会先加载低码率版本再逐级切换。若长时间卡顿，建议切换网络或稍后重试，也可先在片单页查看文字简介再决定是否播放。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" style="padding-top:20px">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅豆mv每周片单速递</h2>
+          <p>每周一封邮件，只写这周新增了哪些影像单元、适合什么场景看，以及编辑的一两句短评。随时可以退订，不做任何二次推送。</p>
+        </div>
+        <div>
+          <form id="subForm">
+            <input id="subEmail" type="email" placeholder="你的邮箱地址" aria-label="订阅邮箱" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>豆mv媒体在线免费观看</h4>
+        <p>一个以策展逻辑组织音乐影像的在线站点，关注影视MV、短视频音乐与现场记录，让内容更容易被找到，也更容易被记住。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#feature">平台特色</a></li>
+          <li><a href="#playlist">精选片单</a></li>
+          <li><a href="#howto">观看指南</a></li>
+          <li><a href="#news">内容动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#playlist">电影原声</a></li>
+          <li><a href="#playlist">慢拍民谣</a></li>
+          <li><a href="#playlist">电子夜景</a></li>
+          <li><a href="#playlist">现场纪录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li>投稿邮箱：submit@doumv.example.com</li>
+          <li>合作咨询：hello@doumv.example.com</li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 豆mv媒体在线免费观看 · 保留所有权利</span>
+      <span>页面展示内容为演示信息，仅供品牌展示使用</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuBtn.classList.toggle('open',open);
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      menuBtn.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var cards=[].slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var tags=[].slice.call(document.querySelectorAll('.tag'));
+  var hint=document.getElementById('resultHint'),emptyHint=document.getElementById('emptyHint');
+  var activeTag='全部';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tagStr=card.getAttribute('data-tag')||'';
+      var title=(card.getAttribute('data-title')||'')+' '+card.textContent.toLowerCase();
+      var tagOk=(activeTag==='全部') || tagStr.indexOf(activeTag)>-1;
+      var qOk=(q==='') || title.indexOf(q)>-1;
+      var ok=tagOk&&qOk;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    hint.textContent=shown===0?'当前筛选条件下没有匹配的片单。':'共 '+shown+' 个精选片单，点击卡片下方按钮可收藏或点赞。';
+    emptyHint.style.display=shown===0?'block':'none';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  searchBtn.addEventListener('click',function(){
+    applyFilter();
+    showToast('已按「'+(searchInput.value.trim()||activeTag)+'」筛选片单');
+  });
+  searchInput.addEventListener('keydown',function(e){ if(e.key==='Enter'){e.preventDefault();searchBtn.click();} });
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      tags.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+      t.classList.add('active');t.setAttribute('aria-selected','true');
+      activeTag=t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=btn.querySelector('.n'),cur=parseInt(n.textContent,10)||0;
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      n.textContent=on?cur+1:Math.max(cur-1,0);
+      btn.querySelector('.ic').textContent=on?'♥':'♥';
+      showToast(on?'已点赞，感谢你的推荐':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.querySelector('.t').textContent=on?'已收藏':'收藏';
+      btn.querySelector('.ic').textContent=on?'★':'☆';
+      showToast(on?'已加入你的收藏列表':'已取消收藏');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm'),subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent='邮箱格式看起来不太对，请检查后再试。';
+      return;
+    }
+    subMsg.textContent='订阅成功，下一期片单速递会发送到 '+v+'。';
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
